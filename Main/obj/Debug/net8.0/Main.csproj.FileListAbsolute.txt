@@ -43,3 +43,18 @@ D:\Kuyliah\Semester 4\Tubes KPL\Clone GitHub\GUI-KPL\Main\obj\Debug\net8.0\refin
 D:\Kuyliah\Semester 4\Tubes KPL\Clone GitHub\GUI-KPL\Main\obj\Debug\net8.0\Main.pdb
 D:\Kuyliah\Semester 4\Tubes KPL\Clone GitHub\GUI-KPL\Main\obj\Debug\net8.0\Main.genruntimeconfig.cache
 D:\Kuyliah\Semester 4\Tubes KPL\Clone GitHub\GUI-KPL\Main\obj\Debug\net8.0\ref\Main.dll
+C:\GUI-KPL\Main\bin\Debug\net8.0\Main.exe
+C:\GUI-KPL\Main\bin\Debug\net8.0\Main.deps.json
+C:\GUI-KPL\Main\bin\Debug\net8.0\Main.runtimeconfig.json
+C:\GUI-KPL\Main\bin\Debug\net8.0\Main.dll
+C:\GUI-KPL\Main\bin\Debug\net8.0\Main.pdb
+C:\GUI-KPL\Main\obj\Debug\net8.0\Main.GeneratedMSBuildEditorConfig.editorconfig
+C:\GUI-KPL\Main\obj\Debug\net8.0\Main.AssemblyInfoInputs.cache
+C:\GUI-KPL\Main\obj\Debug\net8.0\Main.AssemblyInfo.cs
+C:\GUI-KPL\Main\obj\Debug\net8.0\Main.csproj.CoreCompileInputs.cache
+C:\GUI-KPL\Main\obj\Debug\net8.0\Main.sourcelink.json
+C:\GUI-KPL\Main\obj\Debug\net8.0\Main.dll
+C:\GUI-KPL\Main\obj\Debug\net8.0\refint\Main.dll
+C:\GUI-KPL\Main\obj\Debug\net8.0\Main.pdb
+C:\GUI-KPL\Main\obj\Debug\net8.0\Main.genruntimeconfig.cache
+C:\GUI-KPL\Main\obj\Debug\net8.0\ref\Main.dll

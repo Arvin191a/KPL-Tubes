@@ -9,7 +9,7 @@ namespace View
 {
     public partial class TabelBarang : Form
     {
-        public string fileDataPathBarang = "D:\\GUI-KPL\\Main\\Data\\dataBarang.json";
+        public string fileDataPathBarang = "C:\\GUI-KPL\\Main\\Data\\dataBarang.json";
 
         public TabelBarang()
         {
